@@ -1,7 +1,5 @@
 
-/* =========================
-   GRUNDEINSTELLUNGEN
-========================= */
+/* GRUNDEINSTELLUNGEN */
 
 * {
     margin: 0;
@@ -20,9 +18,7 @@ body {
     color: #25213b;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
+/* NAVIGATION */
 
 .navbar {
     display: flex;
@@ -88,9 +84,7 @@ body {
 }
 
 
-/* =========================
-   HERO-BEREICH
-========================= */
+/* HERO-BEREICH */
 
 .hero {
     min-height: 570px;
@@ -168,9 +162,7 @@ body {
 }
 
 
-/* =========================
-   HERO VISUAL
-========================= */
+/* HERO VISUAL */
 
 .hero-visual {
     position: relative;
@@ -218,9 +210,7 @@ body {
 }
 
 
-/* =========================
-   SO FUNKTIONIERT ES
-========================= */
+/* SO FUNKTIONIERT ES */
 
 .how-section,
 .skills-section {
@@ -277,9 +267,7 @@ body {
 }
 
 
-/* =========================
-   FÄHIGKEITEN
-========================= */
+/* FÄHIGKEITEN */
 
 .skills-section {
     background: #f3f0ff;
@@ -313,9 +301,9 @@ body {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+
+  /* FOOTER */
+
 
 footer {
     text-align: center;
@@ -326,9 +314,8 @@ footer {
 }
 
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+
+   /* RESPONSIVE DESIGN */
 
 @media (max-width: 900px) {
 
