@@ -20,15 +20,18 @@
             Skill<span>Swap</span>
         </a>
 
-        <nav class="navigation">
-            <a href="#startseite">Startseite</a>
-            <a href="#so-funktioniert-es">So funktioniert's</a>
-            <a href="#faehigkeiten">Fähigkeiten</a>
+       <nav class="navigation">
+    <a href="#startseite">Startseite</a>
+    <a href="#so-funktioniert-es">So funktioniert's</a>
+    <a href="#faehigkeiten">Fähigkeiten</a>
+    <a href="#partner">Partner</a>
+    <a href="#vorteile">Warum SkillSwap?</a>
         </nav>
 
         <div class="nav-buttons">
-            <a href="#" class="login-button">Anmelden</a>
-            <a href="#" class="signup-button">Registrieren</a>
+            <a href="pages/login.html">Anmelden</a>
+          <a href="pages/register.html" class="signup-button">
+    Registrieren</a>
         </div>
 
     </header>
@@ -53,8 +56,8 @@
                 <p class="hero-description">
                     Du kannst etwas, das andere lernen möchten?
                     Und du möchtest selbst etwas Neues lernen?
-                    Bei SkillSwap tauscht ihr Wissen miteinander –
-                    ganz ohne Geld.
+                    Bei SkillSwap findet ihr euch und tauscht eure Fähigkeiten
+                    gegenseitig aus – ganz ohne Geld.
                 </p>
 
                 <div class="hero-buttons">
@@ -167,53 +170,281 @@
                 welche Fähigkeiten dich interessieren.
             </p>
 
-            <div class="skill-list">
+         
+<div class="skill-list">
 
-                <div class="skill-item">
-                    <span>💻</span>
-                    <h3>Programmierung</h3>
-                </div>
+    <a href="pages/search.html?skill=Programmierung" class="skill-item">
+        <span>💻</span>
+        <h3>Programmierung</h3>
+        <p>Java, Python, JavaScript</p>
+        <small>Fähigkeit entdecken →</small>
+    </a>
 
-                <div class="skill-item">
-                    <span>🌍</span>
-                    <h3>Sprachen</h3>
-                </div>
+   
+<a href="pages/search.html?skill=Sprachen" class="skill-item">
+    <span>🌍</span>
+    <h3>Sprachen</h3>
+    <p>Entdecke und lerne Sprachen aus aller Welt.</p>
+    <small>Alle Sprachen entdecken →</small>
+</a>
 
-                <div class="skill-item">
-                    <span>🎨</span>
-                    <h3>Grafikdesign</h3>
-                </div>
 
-                <div class="skill-item">
-                    <span>📸</span>
-                    <h3>Fotografie</h3>
-                </div>
+    <a href="pages/search.html?skill=Grafikdesign" class="skill-item">
+        <span>🎨</span>
+        <h3>Grafikdesign</h3>
+        <p>Design, Illustration, UI/UX</p>
+        <small>Fähigkeit entdecken →</small>
+    </a>
 
-                <div class="skill-item">
-                    <span>🎸</span>
-                    <h3>Musik</h3>
-                </div>
+    <a href="pages/search.html?skill=Fotografie" class="skill-item">
+        <span>📸</span>
+        <h3>Fotografie</h3>
+        <p>Porträts, Bildbearbeitung</p>
+        <small>Fähigkeit entdecken →</small>
+    </a>
 
-                <div class="skill-item">
-                    <span>📊</span>
-                    <h3>Datenanalyse</h3>
-                </div>
+    <a href="pages/search.html?skill=Musik" class="skill-item">
+        <span>🎸</span>
+        <h3>Musik</h3>
+        <p>Gitarre, Klavier, Gesang</p>
+        <small>Fähigkeit entdecken →</small>
+    </a>
 
-            </div>
+    <a href="pages/search.html?skill=Datenanalyse" class="skill-item">
+        <span>📊</span>
+        <h3>Datenanalyse</h3>
+        <p>SQL, Excel, Datenvisualisierung</p>
+        <small>Fähigkeit entdecken →</small>
+    </a>
+
+</div>
+
 
         </section>
+
+<!-- PASSENDE LERNPARTNER -->
+
+<section class="partners-section" id="partner">
+
+    <p class="subtitle">WISSEN TEILEN UND NEUES LERNEN</p>
+
+    <h2>Finde deinen SkillSwap-Partner</h2>
+
+    <p class="section-description">
+        Jeder kann etwas anbieten und gleichzeitig etwas Neues lernen.
+        Hier sind einige Beispiele:
+    </p>
+
+    <div class="partner-list">
+
+        <article class="partner-card">
+
+            <div class="partner-avatar">👩🏻‍💻</div>
+
+            <h3>Alice</h3>
+
+            <p class="partner-location">📍 Gießen</p>
+
+            <div class="partner-skills">
+                <div>
+                    <span>Angebot</span>
+                    <strong>Englisch</strong>
+                </div>
+
+                <div>
+                    <span>Gesucht</span>
+                    <strong>Java</strong>
+                </div>
+            </div>
+
+            <p class="match-text">↔ Ein möglicher SkillSwap!</p>
+
+        </article>
+
+
+        <article class="partner-card">
+
+            <div class="partner-avatar">👨🏻‍🎨</div>
+
+            <h3>Bob</h3>
+
+            <p class="partner-location">📍 Frankfurt</p>
+
+            <div class="partner-skills">
+                <div>
+                    <span>Angebot</span>
+                    <strong>Java</strong>
+                </div>
+
+                <div>
+                    <span>Gesucht</span>
+                    <strong>Englisch</strong>
+                </div>
+            </div>
+
+            <p class="match-text">↔ Passt zu Alice!</p>
+
+        </article>
+
+
+        <article class="partner-card">
+
+            <div class="partner-avatar">👩🏽‍🎨</div>
+
+            <h3>Sarah</h3>
+
+            <p class="partner-location">📍 Marburg</p>
+
+            <div class="partner-skills">
+                <div>
+                    <span>Angebot</span>
+                    <strong>Grafikdesign</strong>
+                </div>
+
+                <div>
+                    <span>Gesucht</span>
+                    <strong>Fotografie</strong>
+                </div>
+            </div>
+
+            <p class="match-text">↔ Neue Möglichkeiten entdecken</p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- WARUM SKILLSWAP -->
+
+<section class="benefits-section" id="vorteile">
+
+    <p class="subtitle">MEHR ALS NUR LERNEN</p>
+
+    <h2>Warum SkillSwap?</h2>
+
+    <p class="section-description">
+        Wissen sollte geteilt werden können.
+        Jeder Mensch hat Fähigkeiten, die für andere wertvoll sind.
+    </p>
+
+    <div class="benefits-list">
+
+        <article class="benefit-item">
+            <span>🤝</span>
+            <h3>Gegenseitiger Austausch</h3>
+            <p>
+                Du gibst dein Wissen weiter und lernst
+                gleichzeitig etwas von anderen.
+            </p>
+        </article>
+
+        <article class="benefit-item">
+            <span>💜</span>
+            <h3>Ganz ohne Geld</h3>
+            <p>
+                Deine Fähigkeiten sind deine Währung.
+                Ihr tauscht Wissen statt Geld.
+            </p>
+        </article>
+
+        <article class="benefit-item">
+            <span>🌍</span>
+            <h3>Menschen verbinden</h3>
+            <p>
+                Lerne Menschen aus verschiedenen
+                Kulturen und Ländern kennen.
+            </p>
+        </article>
+
+        <article class="benefit-item">
+            <span>🚀</span>
+            <h3>Gemeinsam wachsen</h3>
+            <p>
+                Entdecke neue Interessen und entwickle
+                deine persönlichen Fähigkeiten weiter.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- REGISTRIERUNGSAUFRUF -->
+
+<section class="join-section">
+
+    <div class="join-content">
+
+        <p class="subtitle">DEINE FÄHIGKEITEN WARTEN SCHON</p>
+
+        <h2>Was kannst du teilen?</h2>
+
+        <p>
+            Vielleicht kannst du programmieren, eine Sprache sprechen,
+            ein Instrument spielen oder etwas ganz anderes.
+            Finde Menschen, mit denen du voneinander lernen kannst.
+        </p>
+
+        <a href="pages/register.html" class="join-button">
+            Jetzt kostenlos registrieren →
+        </a>
+
+        <span class="join-note">
+            Kostenlos starten. Neue Fähigkeiten entdecken.
+        </span>
+
+    </div>
+
+</section>
+
+
+
 
     </main>
 
 
-    <!-- Footer -->
-    <footer>
+    
+<!-- FOOTER -->
 
-        <p>
-            © 2026 SkillSwap – Wissen wächst, wenn man es teilt.
-        </p>
+<footer class="footer">
 
-    </footer>
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <a href="#startseite" class="logo">
+                Skill<span>Swap</span>
+            </a>
+
+            <p>
+                Wissen wächst, wenn man es teilt.
+                Gemeinsam lernen. Gemeinsam wachsen.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>SkillSwap</h3>
+            <a href="#startseite">Startseite</a>
+            <a href="#so-funktioniert-es">So funktioniert's</a>
+            <a href="#faehigkeiten">Fähigkeiten</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Entdecken</h3>
+            <a href="#partner">Lernpartner</a>
+            <a href="#vorteile">Warum SkillSwap?</a>
+            <a href="pages/premium.html">Premium</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 SkillSwap. Alle Rechte vorbehalten.</p>
+        <p>Mit Wissen verbinden wir Menschen. 💜</p>
+    </div>
+
+</footer>
+
 
 
     <script src="js/script.js"></script>

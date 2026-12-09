@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7fc;
+    color: #25213b;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.login-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #29213f;
+}
+
+.logo span {
+    color: #8b5cf6;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #625b75;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #8b5cf6;
+}
+
+/* LOGIN CONTAINER */
+
+.login-container {
+    width: 84%;
+    max-width: 1200px;
+    min-height: 650px;
+    margin: 45px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* LINKER BEREICH */
+
+.login-intro {
+    padding: 35px;
+}
+
+.subtitle {
+    display: inline-block;
+    color: #8b5cf6;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.login-intro h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #29213f;
+    margin-bottom: 25px;
+}
+
+.login-intro h1 span {
+    color: #8b5cf6;
+}
+
+.login-intro p {
+    color: #777187;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 430px;
+}
+
+/* ANMELDEN-BUTTON */
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #7041d8;
+    transform: translateY(-2px);
+}
+
+/* PASSWORT VERGESSEN */
+
+.forgot-password {
+    text-align: right;
+    margin-bottom: 22px;
+}
+
+.forgot-password a {
+    color: #8b5cf6;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* REGISTRIERUNGSLINK */
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777187;
+}
+
+.register-link a {
+    color: #8b5cf6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .login-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 25px auto;
+    }
+
+    .login-intro {
+        padding: 15px;
+    }
+
+    .login-intro h1 {
+        font-size: 36px;
+    }
+
+    .login-form-section {
+        padding: 30px 22px;
+    }
+
+    .login-header {
+        padding: 20px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-intro h1 {
+        font-size: 30px;
+    }
+
+    .back-link {
+        font-size: 12px;
+    }
+}
