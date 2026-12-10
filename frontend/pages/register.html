@@ -70,20 +70,47 @@
                            name="email" placeholder="name@beispiel.de" required>
                 </div>
 
-                <div class="form-group">
-                    <label for="password">Passwort</label>
-                    <input type="password" id="password" 
-                           name="password" placeholder="Mindestens 8 Zeichen" minlength="8" required>
-                </div>
+               <div class="form-group">
+    <label for="password">Passwort</label>
 
-                <div class="form-group">
-                    <label for="confirmPassword">Passwort bestätigen</label>
-                    <input type="password" id="confirmpassword"
-                           name="confirmPassword" placeholder="Passwort wiederholen" required>
-                </div>
+    <div class="password-wrapper">
+        <input type="password" id="password"
+               name="password"
+               placeholder="Mindestens 8 Zeichen"
+               minlength="8" required>
 
-                <label class="terms">
-        <input type="checkbox" id="terms" required>
+        <button type="button" class="password-toggle" data-target="password">
+            <svg viewBox="0 0 24 24" width="21" height="21"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+            </svg>
+        </button>
+    </div>
+</div>
+
+   <div class="form-group">
+    <label for="confirmPassword">Passwort bestätigen</label>
+
+    <div class="password-wrapper">
+        <input type="password" id="confirmPassword"
+               name="confirmPassword"
+               placeholder="Passwort wiederholen"
+               required>
+            <button type="button" class="password-toggle" data-target="confirmPassword">
+            <svg viewBox="0 0 24 24" width="21" height="21"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+            </svg>
+        </button>
+       
+    </div>
+</div>
         <span>
             Ich akzeptiere die Nutzungsbedingungen und
             Datenschutzbestimmungen.
@@ -93,6 +120,7 @@
                 <button type="submit" class="register-button">
                     Kostenlos registrieren
                 </button>
+                <p id="form-message"></p>
 
             </form>
 

@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +11,8 @@ body {
     color: #242039;
     min-height: 100vh;
 }
+
+/* HEADER */
 
 .register-header {
     height: 82px;
@@ -44,6 +47,8 @@ body {
 .back-link:hover {
     color: #8b70e8;
 }
+
+/* REGISTRIERUNGSBEREICH */
 
 .register-container {
     max-width: 1200px;
@@ -93,6 +98,8 @@ body {
     line-height: 1.9;
 }
 
+/* FORMULAR-KARTE */
+
 .register-form-section {
     position: relative;
     background: #ffffff;
@@ -115,6 +122,8 @@ body {
     line-height: 1.7;
     margin-bottom: 32px;
 }
+
+/* EINGABEFELDER */
 
 .form-group {
     margin-bottom: 22px;
@@ -155,6 +164,56 @@ body {
     box-shadow: 0 0 0 4px rgba(139, 112, 232, 0.11);
 }
 
+/* PASSWORTFELDER MIT AUGEN-ICON */
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 50px;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #827d92;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.password-toggle:hover {
+    color: #8062dc;
+}
+
+.password-toggle:focus-visible {
+    outline: 2px solid #9278e5;
+    border-radius: 5px;
+}
+
+.eye-icon {
+    pointer-events: none;
+}
+
+input[type="password"] {
+    letter-spacing: 1px;
+}
+
+/* NUTZUNGSBEDINGUNGEN */
+
 .terms {
     display: flex;
     align-items: flex-start;
@@ -185,6 +244,8 @@ body {
     text-decoration: underline;
 }
 
+/* REGISTRIERUNGSBUTTON */
+
 .register-button {
     width: 100%;
     height: 56px;
@@ -208,12 +269,41 @@ body {
     transform: translateY(0);
 }
 
+/* FORMULAR-MELDUNGEN */
+
+.form-message {
+    margin-top: 15px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    display: none;
+}
+
+.form-message.error {
+    display: block;
+    color: #c0392b;
+    background: #fff0ef;
+    border: 1px solid #ffd5d1;
+}
+
+.form-message.success {
+    display: block;
+    color: #21865b;
+    background: #edfff5;
+    border: 1px solid #c5f0d8;
+}
+
+/* LOGIN-LINK */
+
 .login-link {
     margin-top: 28px;
     text-align: center;
     color: #928ca1;
     font-size: 13px;
 }
+
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 900px) {
     .register-container {
@@ -266,8 +356,15 @@ body {
         font-size: 25px;
     }
 }
-/* PASSWORTFELDER */
+/* Natives Browser-Passwortauge ausblenden */
 
-input[type="password"] {
-    letter-spacing: 1px;
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+
+input::-webkit-credentials-auto-fill-button {
+    visibility: hidden;
+    display: none !important;
+    pointer-events: none;
 }
