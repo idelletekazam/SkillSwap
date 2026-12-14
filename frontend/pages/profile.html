@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mein Profil | SkillSwap</title>
+
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+
+    <header class="profile-header">
+        <a href="../index.html" class="logo">
+            Skill<span>Swap</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">Startseite</a>
+            <a href="#">Entdecken</a>
+            <a href="#">Nachrichten</a>
+        </nav>
+
+        <a href="login.html" class="logout-button">Abmelden</a>
+    </header>
+
+    <main class="profile-container">
+
+        <section class="profile-intro">
+            <p class="subtitle">DEIN SKILLSWAP PROFIL</p>
+            <h1>Zeig der Welt, <span>was du kannst.</span></h1>
+            <p>
+                Teile deine Interessen, biete deine Fähigkeiten an
+                und entdecke, was du von anderen lernen kannst.
+            </p>
+        </section>
+
+        <section class="profile-card">
+
+           
+<div class="profile-picture">
+    <img
+        src="../images/default-profile.png"
+        alt="Profilbild"
+        id="display-picture"
+    >
+</div>
+
+<button type="button" class="upload-picture-button" id="open-image-modal">
+    📷 Profilbild hinzufügen
+</button>
+
+<div class="image-modal" id="image-modal" hidden>
+    <div class="image-modal-content">
+
+        <button type="button" class="close-modal" id="close-image-modal">
+            &times;
+        </button>
+
+        <h2>   Profilbild hinzufügen</h2>
+        <p>Wähle ein neues Bild für dein Profil aus.</p>
+
+        <div class="image-preview">
+            <img
+                src="../images/default-profile.png"
+                alt="Bildvorschau"
+                id="image-preview"
+            >
+        </div>
+
+        <label for="profile-image" class="choose-image-button">
+            Bild auswählen
+        </label>
+
+        <input type="file" id="profile-image" accept="image/*" hidden>
+
+        <p id="selected-file">Noch kein Bild ausgewählt</p>
+
+        <div class="modal-actions">
+            <button type="button" id="cancel-image" class="cancel-image">
+                Abbrechen
+            </button>
+
+            <button type="button" id="save-profile-image" class="save-image" disabled>
+                Profilbild aktualisieren
+            </button>
+        </div>
+
+    </div>
+</div>
+
+
+<input
+    type="file"
+    id="profile-image"
+    accept="image/*"
+    hidden
+>
+
+<div class="profile-image-actions" id="profile-image-actions" hidden>
+    <button type="button" id="save-profile-image">
+        Profilbild speichern
+    </button>
+
+    <button type="button" id="cancel-profile-image">
+        Abbrechen
+    </button>
+</div>
+<h2 id="display-name">Dein Name</h2>
+<p class="profile-location" id="display-location">Dein Standort</p>
+
+           <button class="edit-profile-button" id="edit-profile-button">
+    Profil bearbeiten
+</button>
+
+<form id="profile-edit-form" hidden>
+
+    <h3>Persönliche Informationen</h3>
+
+    <label for="profile-name">Name</label>
+    <input type="text" id="profile-name" placeholder="Dein Name">
+
+    <label for="profile-location">Standort</label>
+    <input type="text" id="profile-location" placeholder="Dein Standort">
+
+    <label for="profile-about">Über mich</label>
+    <textarea id="profile-about" placeholder="Erzähle etwas über dich..."></textarea>
+
+    <label for="offered-skills">Meine Fähigkeiten</label>
+    <textarea id="offered-skills" placeholder="Was kannst du anderen beibringen?"></textarea>
+
+    <label for="wanted-skills">Das möchte ich lernen</label>
+    <textarea id="wanted-skills" placeholder="Was möchtest du lernen?"></textarea>
+
+    <button type="submit">Änderungen speichern</button>
+
+</form>
+
+            <div class="about-section">
+    <h3>Über mich</h3>
+    <p id="display-about">
+        Erzähle anderen etwas über dich und deine Interessen.
+    </p>
+</div>
+
+           <div class="skills-section">
+    <h3>Meine Fähigkeiten</h3>
+    <div id="display-offered-skills">
+        <p>Hier erscheinen deine Fähigkeiten.</p>
+    </div>
+</div>
+
+            <div class="learning-section">
+    <h3>Das möchte ich lernen</h3>
+    <div id="display-wanted-skills">
+        <p>Hier erscheinen deine Lernziele.</p>
+    </div>
+</div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

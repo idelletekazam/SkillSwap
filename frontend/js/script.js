@@ -9,7 +9,7 @@ if (registerForm) {
 
         const password = document.querySelector("#password").value;
         const confirmPassword = document.querySelector("#confirmPassword").value;
-        const terms = document.querySelector("#terms").checked;
+
 
         const message = document.querySelector("#form-message");
 
@@ -27,11 +27,6 @@ if (registerForm) {
             return;
         }
 
-        if (!terms) {
-            message.textContent = "Bitte akzeptiere die Nutzungsbedingungen.";
-            message.classList.add("error");
-            return;
-        }
 
         message.textContent = "Deine Eingaben sind gültig!";
         message.classList.add("success");
@@ -85,3 +80,158 @@ passwordButtons.forEach(function (button) {
     });
 
 });
+
+// PROFIL BEARBEITEN
+
+const editProfileButton = document.querySelector("#edit-profile-button");
+const profileEditForm = document.querySelector("#profile-edit-form");
+
+if (editProfileButton && profileEditForm) {
+
+    editProfileButton.addEventListener("click", function () {
+
+        profileEditForm.hidden = !profileEditForm.hidden;
+
+        if (profileEditForm.hidden) {
+            editProfileButton.textContent = "Profil bearbeiten";
+        } else {
+            editProfileButton.textContent = "Abbrechen";
+        }
+
+    });
+
+}
+
+const profileForm = document.querySelector("#profile-edit-form");
+
+if (profileForm) {
+    profileForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = document.querySelector("#profile-name").value;
+        const location = document.querySelector("#profile-location").value;
+        const about = document.querySelector("#profile-about").value;
+        const offeredSkills = document.querySelector("#offered-skills").value;
+        const wantedSkills = document.querySelector("#wanted-skills").value;
+
+        document.querySelector("#display-name").textContent = name;
+        document.querySelector("#display-location").textContent = location;
+        document.querySelector("#display-about").textContent = about;
+
+        const offeredContainer = document.querySelector("#display-offered-skills");
+        const wantedContainer = document.querySelector("#display-wanted-skills");
+
+        offeredContainer.replaceChildren();
+        wantedContainer.replaceChildren();
+
+        offeredSkills.split(",").filter(skill => skill.trim()).forEach(skill => {
+            const tag = document.createElement("span");
+            tag.textContent = skill.trim();
+            offeredContainer.appendChild(tag);
+        });
+
+        wantedSkills.split(",").filter(skill => skill.trim()).forEach(skill => {
+            const tag = document.createElement("span");
+            tag.textContent = skill.trim();
+            wantedContainer.appendChild(tag);
+        });
+
+        profileForm.hidden = true;
+        document.querySelector("#edit-profile-button").textContent = "Profil bearbeiten";
+    });
+}
+
+// PROFILBILD POPUP
+
+const openImageModal = document.querySelector("#open-image-modal");
+const imageModal = document.querySelector("#image-modal");
+const closeImageModal = document.querySelector("#close-image-modal");
+
+const profileImageInput = document.querySelector("#profile-image");
+const displayPicture = document.querySelector("#display-picture");
+const imagePreview = document.querySelector("#image-preview");
+
+const saveImageButton = document.querySelector("#save-profile-image");
+const cancelImageButton = document.querySelector("#cancel-image");
+const selectedFileText = document.querySelector("#selected-file");
+
+let selectedImageUrl = null;
+
+if (
+    openImageModal &&
+    imageModal &&
+    closeImageModal &&
+    profileImageInput &&
+    displayPicture &&
+    imagePreview &&
+    saveImageButton &&
+    cancelImageButton &&
+    selectedFileText
+) {
+    function closeImagePopup() {
+        imageModal.hidden = true;
+
+        if (selectedImageUrl) {
+            URL.revokeObjectURL(selectedImageUrl);
+            selectedImageUrl = null;
+        }
+
+        profileImageInput.value = "";
+        imagePreview.src = displayPicture.src;
+        selectedFileText.textContent = "Noch kein Bild ausgewählt";
+        saveImageButton.disabled = true;
+    }
+
+    openImageModal.addEventListener("click", function () {
+        imageModal.hidden = false;
+        imagePreview.src = displayPicture.src;
+    });
+
+    closeImageModal.addEventListener("click", closeImagePopup);
+    cancelImageButton.addEventListener("click", closeImagePopup);
+
+    imageModal.addEventListener("click", function (event) {
+        if (event.target === imageModal) {
+            closeImagePopup();
+        }
+    });
+
+    profileImageInput.addEventListener("change", function () {
+        const file = this.files[0];
+
+        if (!file) return;
+
+        if (!file.type.startsWith("image/")) {
+            alert("Bitte wähle eine Bilddatei aus.");
+            this.value = "";
+            return;
+        }
+
+        if (file.size > 5 * 1024 * 1024) {
+            alert("Das Bild darf maximal 5 MB groß sein.");
+            this.value = "";
+            return;
+        }
+
+        if (selectedImageUrl) {
+            URL.revokeObjectURL(selectedImageUrl);
+        }
+
+        selectedImageUrl = URL.createObjectURL(file);
+
+        imagePreview.src = selectedImageUrl;
+        selectedFileText.textContent = file.name;
+        saveImageButton.disabled = false;
+    });
+
+    saveImageButton.addEventListener("click", function () {
+        if (!selectedImageUrl) return;
+
+        displayPicture.src = selectedImageUrl;
+
+        // URL bleibt erhalten, solange das Profilbild angezeigt wird.
+        selectedImageUrl = null;
+
+        closeImagePopup();
+    });
+}
